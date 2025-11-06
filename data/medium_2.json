@@ -1,0 +1,23 @@
+{
+  "nodes":[
+    {"id":"N0"},{"id":"N1"},{"id":"N2"},{"id":"N3"},{"id":"N4"},{"id":"N5"},
+    {"id":"N6"},{"id":"N7"},{"id":"N8"},{"id":"N9"},{"id":"N10"},{"id":"N11"},{"id":"N12"}
+  ],
+  "edges":[
+    {"from":"N0","to":"N1","weight":1},
+    {"from":"N1","to":"N2","weight":1},
+    {"from":"N2","to":"N3","weight":1},
+
+    {"from":"N3","to":"N1","weight":2},
+
+    {"from":"N2","to":"N4","weight":3},
+    {"from":"N4","to":"N5","weight":1},
+    {"from":"N5","to":"N6","weight":2},
+    {"from":"N6","to":"N7","weight":3},
+    {"from":"N7","to":"N8","weight":2},
+    {"from":"N8","to":"N9","weight":3},
+    {"from":"N9","to":"N10","weight":4},
+    {"from":"N10","to":"N11","weight":2},
+    {"from":"N11","to":"N12","weight":1}
+  ]
+}

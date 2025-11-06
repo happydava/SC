@@ -1,0 +1,25 @@
+{
+  "nodes":[
+    {"id":"A"},{"id":"B"},{"id":"C"},{"id":"D"},{"id":"E"},{"id":"F"},{"id":"G"},
+    {"id":"H"},{"id":"I"},{"id":"J"},{"id":"K"},{"id":"L"},{"id":"M"},{"id":"N"}
+  ],
+  "edges":[
+    {"from":"A","to":"B","weight":1},
+    {"from":"B","to":"C","weight":2},
+    {"from":"C","to":"A","weight":3},
+
+    {"from":"D","to":"E","weight":2},
+    {"from":"E","to":"F","weight":2},
+    {"from":"F","to":"D","weight":1},
+
+    {"from":"C","to":"D","weight":3},
+    {"from":"F","to":"G","weight":1},
+    {"from":"G","to":"H","weight":3},
+    {"from":"H","to":"I","weight":2},
+    {"from":"I","to":"J","weight":2},
+    {"from":"J","to":"K","weight":4},
+    {"from":"K","to":"L","weight":1},
+    {"from":"L","to":"M","weight":3},
+    {"from":"M","to":"N","weight":1}
+  ]
+}

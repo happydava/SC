@@ -1,0 +1,29 @@
+{
+  "nodes":[
+    {"id":"A"},{"id":"B"},{"id":"C"},{"id":"D"},{"id":"E"},{"id":"F"},{"id":"G"},{"id":"H"},{"id":"I"},{"id":"J"},
+    {"id":"K"},{"id":"L"},{"id":"M"},{"id":"N"},{"id":"O"},{"id":"P"},{"id":"Q"},{"id":"R"},{"id":"S"},{"id":"T"}
+  ],
+  "edges":[
+    {"from":"A","to":"B","weight":2},
+    {"from":"B","to":"C","weight":2},
+    {"from":"C","to":"A","weight":1},
+
+    {"from":"D","to":"E","weight":3},
+    {"from":"E","to":"F","weight":1},
+    {"from":"F","to":"D","weight":3},
+
+    {"from":"C","to":"H","weight":3},
+    {"from":"H","to":"I","weight":1},
+    {"from":"I","to":"J","weight":4},
+    {"from":"J","to":"K","weight":5},
+    {"from":"K","to":"L","weight":1},
+    {"from":"L","to":"M","weight":2},
+    {"from":"M","to":"N","weight":2},
+    {"from":"N","to":"O","weight":1},
+    {"from":"O","to":"P","weight":3},
+    {"from":"P","to":"Q","weight":1},
+    {"from":"Q","to":"R","weight":4},
+    {"from":"R","to":"S","weight":5},
+    {"from":"S","to":"T","weight":2}
+  ]
+}

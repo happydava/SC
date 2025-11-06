@@ -1,0 +1,37 @@
+{
+  "nodes":[
+    {"id":"X0"},{"id":"X1"},{"id":"X2"},{"id":"X3"},{"id":"X4"},{"id":"X5"},{"id":"X6"},{"id":"X7"},{"id":"X8"},{"id":"X9"},
+    {"id":"X10"},{"id":"X11"},{"id":"X12"},{"id":"X13"},{"id":"X14"},{"id":"X15"},{"id":"X16"},{"id":"X17"},{"id":"X18"},{"id":"X19"},
+    {"id":"X20"},{"id":"X21"},{"id":"X22"}
+  ],
+  "edges":[
+    {"from":"X0","to":"X1","weight":1},
+    {"from":"X1","to":"X2","weight":1},
+    {"from":"X2","to":"X0","weight":1},
+
+    {"from":"X3","to":"X4","weight":1},
+    {"from":"X4","to":"X5","weight":1},
+    {"from":"X5","to":"X3","weight":1},
+
+    {"from":"X6","to":"X7","weight":1},
+    {"from":"X7","to":"X8","weight":1},
+    {"from":"X8","to":"X6","weight":1},
+
+    {"from":"X2","to":"X6","weight":2},
+
+    {"from":"X8","to":"X9","weight":2},
+    {"from":"X9","to":"X10","weight":2},
+    {"from":"X10","to":"X11","weight":2},
+    {"from":"X11","to":"X12","weight":1},
+    {"from":"X12","to":"X13","weight":2},
+    {"from":"X13","to":"X14","weight":2},
+    {"from":"X14","to":"X15","weight":3},
+    {"from":"X15","to":"X16","weight":4},
+    {"from":"X16","to":"X17","weight":2},
+    {"from":"X17","to":"X18","weight":3},
+    {"from":"X18","to":"X19","weight":1},
+    {"from":"X19","to":"X20","weight":2},
+    {"from":"X20","to":"X21","weight":3},
+    {"from":"X21","to":"X22","weight":1}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "nodes":[{"id":"A"},{"id":"B"},{"id":"C"},{"id":"D"}],
+  "edges":[
+    {"from":"A","to":"B","weight":3},
+    {"from":"B","to":"C","weight":2},
+    {"from":"C","to":"A","weight":1},
+    {"from":"B","to":"D","weight":5}
+  ]
+}
+

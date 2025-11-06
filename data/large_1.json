@@ -1,0 +1,31 @@
+{
+  "nodes":[
+    {"id":"N0"},{"id":"N1"},{"id":"N2"},{"id":"N3"},{"id":"N4"},{"id":"N5"},{"id":"N6"},{"id":"N7"},{"id":"N8"},{"id":"N9"},
+    {"id":"N10"},{"id":"N11"},{"id":"N12"},{"id":"N13"},{"id":"N14"},{"id":"N15"},{"id":"N16"},{"id":"N17"},{"id":"N18"},{"id":"N19"}
+  ],
+  "edges":[
+    {"from":"N0","to":"N1","weight":3},
+    {"from":"N1","to":"N2","weight":2},
+    {"from":"N2","to":"N0","weight":1},
+
+    {"from":"N3","to":"N4","weight":2},
+    {"from":"N4","to":"N5","weight":2},
+    {"from":"N5","to":"N3","weight":1},
+
+    {"from":"N6","to":"N7","weight":1},
+    {"from":"N7","to":"N8","weight":4},
+    {"from":"N8","to":"N9","weight":5},
+    {"from":"N2","to":"N6","weight":1},
+
+    {"from":"N9","to":"N10","weight":4},
+    {"from":"N10","to":"N11","weight":2},
+    {"from":"N11","to":"N12","weight":3},
+    {"from":"N12","to":"N13","weight":2},
+    {"from":"N13","to":"N14","weight":1},
+    {"from":"N14","to":"N15","weight":2},
+    {"from":"N15","to":"N16","weight":3},
+    {"from":"N16","to":"N17","weight":2},
+    {"from":"N17","to":"N18","weight":4},
+    {"from":"N18","to":"N19","weight":1}
+  ]
+}

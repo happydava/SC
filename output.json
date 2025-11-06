@@ -1,0 +1,93 @@
+{
+  "results" : [ {
+    "file" : "large_1.json",
+    "SCCs" : [ [ "N19" ], [ "N18" ], [ "N17" ], [ "N16" ], [ "N15" ], [ "N14" ], [ "N13" ], [ "N12" ], [ "N11" ], [ "N10" ], [ "N9" ], [ "N8" ], [ "N7" ], [ "N6" ], [ "N2", "N1", "N0" ], [ "N5", "N4", "N3" ] ],
+    "SCC_count" : 16,
+    "topological_component_order" : [ 14, 15, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "N2", "N1", "N0", "N5", "N4", "N3", "N6", "N7", "N8", "N9", "N10", "N11", "N12", "N13", "N14", "N15", "N16", "N17", "N18", "N19" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "N2" ],
+    "SCC_time_ns" : 617000
+  }, {
+    "file" : "large_2.json",
+    "SCCs" : [ [ "T" ], [ "S" ], [ "R" ], [ "Q" ], [ "P" ], [ "O" ], [ "N" ], [ "M" ], [ "L" ], [ "K" ], [ "J" ], [ "I" ], [ "H" ], [ "C", "B", "A" ], [ "F", "E", "D" ], [ "G" ] ],
+    "SCC_count" : 16,
+    "topological_component_order" : [ 13, 14, 15, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "C", "B", "A", "F", "E", "D", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "G" ],
+    "SCC_time_ns" : 86200
+  }, {
+    "file" : "large_3.json",
+    "SCCs" : [ [ "X22" ], [ "X21" ], [ "X20" ], [ "X19" ], [ "X18" ], [ "X17" ], [ "X16" ], [ "X15" ], [ "X14" ], [ "X13" ], [ "X12" ], [ "X11" ], [ "X10" ], [ "X9" ], [ "X7", "X6", "X8" ], [ "X2", "X1", "X0" ], [ "X5", "X4", "X3" ] ],
+    "SCC_count" : 17,
+    "topological_component_order" : [ 15, 16, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "X2", "X1", "X0", "X5", "X4", "X3", "X7", "X6", "X8", "X9", "X10", "X11", "X12", "X13", "X14", "X15", "X16", "X17", "X18", "X19", "X20", "X21", "X22" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "X2" ],
+    "SCC_time_ns" : 61800
+  }, {
+    "file" : "medium_1.json",
+    "SCCs" : [ [ "N11" ], [ "N10" ], [ "N9" ], [ "N8" ], [ "N7" ], [ "N6" ], [ "N2", "N1", "N0" ], [ "N5", "N4", "N3" ] ],
+    "SCC_count" : 8,
+    "topological_component_order" : [ 6, 7, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "N2", "N1", "N0", "N5", "N4", "N3", "N6", "N7", "N8", "N9", "N10", "N11" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "N2" ],
+    "SCC_time_ns" : 28400
+  }, {
+    "file" : "medium_2.json",
+    "SCCs" : [ [ "N12" ], [ "N11" ], [ "N10" ], [ "N9" ], [ "N8" ], [ "N7" ], [ "N6" ], [ "N5" ], [ "N4" ], [ "N3", "N2", "N1" ], [ "N0" ] ],
+    "SCC_count" : 11,
+    "topological_component_order" : [ 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "N0", "N3", "N2", "N1", "N4", "N5", "N6", "N7", "N8", "N9", "N10", "N11", "N12" ],
+    "critical_path_length" : 1.0,
+    "critical_path" : [ "N0", "N1" ],
+    "SCC_time_ns" : 37600
+  }, {
+    "file" : "medium_3.json",
+    "SCCs" : [ [ "N" ], [ "M" ], [ "L" ], [ "K" ], [ "J" ], [ "I" ], [ "H" ], [ "G" ], [ "F", "E", "D" ], [ "C", "B", "A" ] ],
+    "SCC_count" : 10,
+    "topological_component_order" : [ 9, 8, 7, 6, 5, 4, 3, 2, 1, 0 ],
+    "task_order" : [ "C", "B", "A", "F", "E", "D", "G", "H", "I", "J", "K", "L", "M", "N" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "C" ],
+    "SCC_time_ns" : 49100
+  }, {
+    "file" : "small_1.json",
+    "SCCs" : [ [ "F" ], [ "E" ], [ "D" ], [ "B" ], [ "C" ], [ "A" ] ],
+    "SCC_count" : 6,
+    "topological_component_order" : [ 5, 3, 4, 2, 1, 0 ],
+    "task_order" : [ "A", "B", "C", "D", "E", "F" ],
+    "critical_path_length" : 3.0,
+    "critical_path" : [ "A", "B" ],
+    "SCC_time_ns" : 25100
+  }, {
+    "file" : "small_2.json",
+    "SCCs" : [ [ "G" ], [ "F" ], [ "E" ], [ "D" ], [ "C", "B", "A" ] ],
+    "SCC_count" : 5,
+    "topological_component_order" : [ 4, 3, 2, 1, 0 ],
+    "task_order" : [ "C", "B", "A", "D", "E", "F", "G" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "C" ],
+    "SCC_time_ns" : 36700
+  }, {
+    "file" : "small_3.json",
+    "SCCs" : [ [ "H" ], [ "G" ], [ "F", "E", "D" ], [ "C", "B", "A" ] ],
+    "SCC_count" : 4,
+    "topological_component_order" : [ 3, 2, 1, 0 ],
+    "task_order" : [ "C", "B", "A", "F", "E", "D", "G", "H" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "C" ],
+    "SCC_time_ns" : 21000
+  }, {
+    "file" : "tasks.json",
+    "SCCs" : [ [ "D" ], [ "C", "B", "A" ] ],
+    "SCC_count" : 2,
+    "topological_component_order" : [ 1, 0 ],
+    "task_order" : [ "C", "B", "A", "D" ],
+    "critical_path_length" : 0.0,
+    "critical_path" : [ "C" ],
+    "SCC_time_ns" : 29500
+  } ]
+}
